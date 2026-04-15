@@ -1,0 +1,13 @@
+{
+  "benchmark_name": "hard_parabola",
+  "problem_name": "hard_parabola",
+  "method_name": "aldi",
+  "category": "soft",
+  "seed": 7409,
+  "repeat_count": 30,
+  "run_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/soft/hard_parabola/aldi/seed_7409",
+  "status": "completed",
+  "timestamp": "2026-04-15 05:20:27",
+  "elapsed_wall_seconds": 87.93400095799007,
+  "proposal_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/soft/hard_parabola/aldi/seed_7409/proposal_evaluations/defensive_gaussian"
+}

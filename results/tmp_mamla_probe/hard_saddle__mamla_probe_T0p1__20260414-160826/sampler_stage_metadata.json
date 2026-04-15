@@ -1,0 +1,54 @@
+{
+  "problem": "hard_saddle",
+  "sampler": "mamla",
+  "sampler_metadata": {
+    "interior_eps": 1e-10,
+    "newton_tol": 1e-10,
+    "max_newton_iterations": 40,
+    "max_backtracks": 40,
+    "initial_jitter": 0.08
+  },
+  "total_sampler_wall_seconds": 64.94453170802444,
+  "num_steps": 1000,
+  "num_particles": 64,
+  "total_particle_steps": 64000,
+  "cumulative_costs": {
+    "cost_particle_updates": 64000.0,
+    "cost_gradient_evals": 64000.0,
+    "cost_barrier_gradient_evals": 64000.0,
+    "cost_barrier_hessian_evals": 64000.0,
+    "cost_inverse_map_solves": 64000.0,
+    "cost_newton_iterations": 412120.0,
+    "cost_proposal_density_evals": 128000.0
+  },
+  "save_steps": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000
+  ],
+  "point_times": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1
+  ],
+  "sampler_config": {
+    "num_particles": 64,
+    "step_size": 0.0001,
+    "final_time": 0.1,
+    "save_time": 0.01,
+    "seed": 314,
+    "progress": false,
+    "progress_steps": 100000
+  }
+}

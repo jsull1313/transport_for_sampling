@@ -1,0 +1,13 @@
+{
+  "benchmark_name": "hard_parabola",
+  "problem_name": "hard_parabola",
+  "method_name": "aldi_gradient_free",
+  "category": "soft",
+  "seed": 8405,
+  "repeat_count": 30,
+  "run_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/soft/hard_parabola/aldi_gradient_free/seed_8405",
+  "status": "completed",
+  "timestamp": "2026-04-15 05:58:36",
+  "elapsed_wall_seconds": 88.01446720899548,
+  "proposal_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/soft/hard_parabola/aldi_gradient_free/seed_8405/proposal_evaluations/defensive_gaussian"
+}

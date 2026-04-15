@@ -1,0 +1,52 @@
+{
+  "problem": "hard_parabola_rare",
+  "sampler": "local_reflected_euler",
+  "sampler_metadata": {
+    "hit_tolerance": 1e-10,
+    "hit_max_iterations": 80,
+    "max_reflections": 8,
+    "inward_nudge": 1e-12
+  },
+  "total_sampler_wall_seconds": 5.057834459003061,
+  "num_steps": 10000,
+  "num_particles": 256,
+  "total_particle_steps": 2560000,
+  "cumulative_costs": {
+    "cost_particle_updates": 2560000.0,
+    "cost_gradient_evals": 2560000.0,
+    "cost_G_evals": 6125924.0,
+    "cost_gaussian_draws": 5120000.0,
+    "cost_boundary_hit_solves": 111395.0,
+    "cost_level_set_gradient_evals": 111394.0
+  },
+  "save_steps": [
+    0,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000
+  ],
+  "point_times": [
+    0.0,
+    0.1,
+    0.2,
+    0.4,
+    0.7,
+    1.0
+  ],
+  "sampler_config": {
+    "num_particles": 256,
+    "step_size": 0.0001,
+    "final_time": 1.0,
+    "save_time": 0.1,
+    "seed": 150571,
+    "progress": false,
+    "progress_steps": 1000000
+  }
+}

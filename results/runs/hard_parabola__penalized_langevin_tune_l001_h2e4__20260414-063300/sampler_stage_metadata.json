@@ -1,0 +1,60 @@
+{
+  "problem": "hard_parabola",
+  "sampler": "penalized_langevin",
+  "sampler_metadata": {
+    "penalty_lambda": 0.01,
+    "projection_mode": "analytic"
+  },
+  "total_sampler_wall_seconds": 3.9776260840008035,
+  "num_steps": 5000,
+  "num_particles": 5000,
+  "total_particle_steps": 25000000,
+  "cumulative_costs": {
+    "cost_particle_updates": 25000000.0,
+    "cost_gradient_evals": 25000000.0,
+    "cost_gaussian_draws": 50000000.0,
+    "cost_projections": 25000000.0,
+    "cost_penalty_distance_sq_sum": 267870.4621804742
+  },
+  "save_steps": [
+    0,
+    100,
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000,
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750,
+    5000
+  ],
+  "point_times": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    1.0
+  ],
+  "sampler_config": {
+    "num_particles": 5000,
+    "step_size": 0.0002,
+    "final_time": 1.0,
+    "save_time": 0.05,
+    "seed": 151,
+    "progress": false,
+    "progress_steps": 100000
+  }
+}

@@ -1,0 +1,26 @@
+- Benchmark directory: `results/benchmarks/sampler_comparison_reflected_vs_projected_vs_mamla__20260414-143200`
+- Datasets: `hard_parabola, hard_parabola_rare, hard_saddle`
+- Methods (ordered): `local_reflected_euler, projected_ula, mamla`
+- Available metrics: point-cloud sliced W2=True, proposal KL=True, Pf abs error=True, ESS=True, repeated-run RMSE/variance=True
+- Cost columns used: sampler-only runtime=`sampler_wall_seconds`, total runtime=`end_to_end_wall_seconds`, budgets=`sampler_model_budget`, `proposal_model_budget`, `end_to_end_model_budget`
+
+## Figure inventory
+- `core_sampler_w2_vs_runtime__hard_parabola`: median and IQR of point-cloud sliced W2 versus sampler-only runtime.
+- `core_proposal_kl_vs_runtime__hard_parabola`: median and IQR of proposal KL versus total runtime.
+- `core_pf_error_vs_runtime__hard_parabola`: median and IQR of absolute Pf error versus total runtime.
+- `core_ess_vs_runtime__hard_parabola`: median and IQR of SNIS ESS versus total runtime.
+- `core_pf_variance_vs_runtime__hard_parabola`: repeated-run RMSE of the Pf estimator versus total runtime.
+- `core_geometry_comparison__hard_parabola`: top row shows representative sampler clouds, bottom row shows the matched defensive-proposal contours.
+- `core_sampler_w2_vs_runtime__hard_parabola_rare`: median and IQR of point-cloud sliced W2 versus sampler-only runtime.
+- `core_proposal_kl_vs_runtime__hard_parabola_rare`: median and IQR of proposal KL versus total runtime.
+- `core_pf_error_vs_runtime__hard_parabola_rare`: median and IQR of absolute Pf error versus total runtime.
+- `core_ess_vs_runtime__hard_parabola_rare`: median and IQR of SNIS ESS versus total runtime.
+- `core_pf_variance_vs_runtime__hard_parabola_rare`: repeated-run RMSE of the Pf estimator versus total runtime.
+- `core_geometry_comparison__hard_parabola_rare`: top row shows representative sampler clouds, bottom row shows the matched defensive-proposal contours.
+- `core_sampler_w2_vs_runtime__hard_saddle`: median and IQR of point-cloud sliced W2 versus sampler-only runtime.
+- `core_proposal_kl_vs_runtime__hard_saddle`: median and IQR of proposal KL versus total runtime.
+- `core_pf_error_vs_runtime__hard_saddle`: median and IQR of absolute Pf error versus total runtime.
+- `core_ess_vs_runtime__hard_saddle`: median and IQR of SNIS ESS versus total runtime.
+- `core_pf_variance_vs_runtime__hard_saddle`: repeated-run RMSE of the Pf estimator versus total runtime.
+- `core_geometry_comparison__hard_saddle`: top row shows representative sampler clouds, bottom row shows the matched defensive-proposal contours.
+- `core_summary_panel`: the main headline figure with rows=datasets and columns for sampler W2, Pf absolute error, and ESS versus runtime.

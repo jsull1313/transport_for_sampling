@@ -1,0 +1,20 @@
+{
+  "suite_name": "overnight_report_sweep_v1",
+  "suite_root": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_smoke",
+  "config_path": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/configs/overnight_sweep.json",
+  "benchmarks": [
+    "hard_parabola"
+  ],
+  "hard_methods": [],
+  "soft_methods": [
+    "aldi_gradient_free"
+  ],
+  "proposal_name": "defensive_gaussian",
+  "proposal_kwargs": {
+    "coordinate_system": "state",
+    "regularization": 1e-06,
+    "broad_inflation": 4.0,
+    "mixing_weight": 0.05
+  },
+  "num_planned_runs": 1
+}

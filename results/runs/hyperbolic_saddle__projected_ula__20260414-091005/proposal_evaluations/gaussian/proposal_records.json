@@ -1,0 +1,18 @@
+{
+  "proposal_name": [
+    "gaussian",
+    "gaussian",
+    "gaussian",
+    "gaussian",
+    "gaussian",
+    "gaussian"
+  ],
+  "coordinate_system": [
+    "state",
+    "state",
+    "state",
+    "state",
+    "state",
+    "state"
+  ]
+}

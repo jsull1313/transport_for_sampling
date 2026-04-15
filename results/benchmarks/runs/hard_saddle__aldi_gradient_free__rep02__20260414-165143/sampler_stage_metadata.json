@@ -1,0 +1,60 @@
+{
+  "problem": "hard_saddle",
+  "sampler": "aldi_gradient_free",
+  "sampler_metadata": {
+    "smoothing_scale": 0.05,
+    "smoothing_shift": 0.2995732273553991,
+    "initialization": "projected_origin_jitter",
+    "initial_jitter": 0.25,
+    "gradient_free": true
+  },
+  "total_sampler_wall_seconds": 1.5460810419754125,
+  "num_steps": 800,
+  "num_particles": 96,
+  "total_particle_steps": 76800,
+  "cumulative_costs": {
+    "cost_particle_updates": 76800.0,
+    "cost_forward_evals": 76800.0,
+    "cost_gradient_evals": 76800.0,
+    "cost_covariance_builds": 800.0,
+    "cost_cross_covariance_builds": 800.0,
+    "cost_centering_ops": 1600.0,
+    "cost_noise_matrix_draws": 7372800.0
+  },
+  "save_steps": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    550,
+    600,
+    650,
+    700,
+    750,
+    800
+  ],
+  "point_times": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8
+  ],
+  "sampler_config": {
+    "num_particles": 96,
+    "step_size": 0.001,
+    "final_time": 0.8,
+    "save_time": 0.05,
+    "seed": 115533,
+    "progress": false,
+    "progress_steps": 1000000
+  }
+}

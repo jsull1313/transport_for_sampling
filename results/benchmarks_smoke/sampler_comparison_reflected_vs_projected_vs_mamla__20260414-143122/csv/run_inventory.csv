@@ -1,0 +1,3 @@
+dataset,sampler,repetition,run_dir,num_saved_snapshots,num_proposal_fit_times,trajectory_times,proposal_eval_metadata_path
+hard_saddle_smoke,projected_ula,0,results/benchmarks_smoke/runs/hard_saddle_smoke__projected_ula__rep00__20260414-143122,3,3,"[0.0, 0.005, 0.01]",results/benchmarks_smoke/runs/hard_saddle_smoke__projected_ula__rep00__20260414-143122/proposal_evaluations/defensive_gaussian/proposal_eval_metadata.json
+hard_saddle_smoke,mamla,0,results/benchmarks_smoke/runs/hard_saddle_smoke__mamla__rep00__20260414-143123,3,3,"[0.0, 0.005, 0.01]",results/benchmarks_smoke/runs/hard_saddle_smoke__mamla__rep00__20260414-143123/proposal_evaluations/defensive_gaussian/proposal_eval_metadata.json

@@ -1,0 +1,38 @@
+{
+  "problem": "hard_saddle",
+  "sampler": "projected_ula",
+  "sampler_metadata": {},
+  "total_sampler_wall_seconds": 0.5892214169725776,
+  "num_steps": 10,
+  "num_particles": 12,
+  "total_particle_steps": 120,
+  "cumulative_costs": {
+    "cost_particle_updates": 120.0,
+    "cost_gradient_evals": 120.0,
+    "cost_G_evals": 240.0,
+    "cost_gaussian_draws": 240.0,
+    "cost_projections": 45.0
+  },
+  "save_steps": [
+    0,
+    5,
+    10
+  ],
+  "point_times": [
+    0.0,
+    0.005,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+  ],
+  "sampler_config": {
+    "num_particles": 12,
+    "step_size": 0.001,
+    "final_time": 0.01,
+    "save_time": 0.005,
+    "seed": 116525,
+    "progress": false,
+    "progress_steps": 1000000
+  }
+}

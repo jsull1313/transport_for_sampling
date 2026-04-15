@@ -1,0 +1,15 @@
+{
+  "benchmark_name": "hard_parabola_rare",
+  "problem_name": "hard_parabola_rare",
+  "method_name": "aldi_gradient_free",
+  "category": "smoothing",
+  "seed": 56604,
+  "repeat_count": 20,
+  "run_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/smoothing/hard_parabola_rare/aldi_gradient_free/aldi_gradient_free_smoothing_tradeoff__0.1/seed_56604",
+  "status": "completed",
+  "timestamp": "2026-04-15 09:48:24",
+  "sweep_name": "aldi_gradient_free_smoothing_tradeoff",
+  "sweep_value": 0.1,
+  "elapsed_wall_seconds": 88.01849083299749,
+  "proposal_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/smoothing/hard_parabola_rare/aldi_gradient_free/aldi_gradient_free_smoothing_tradeoff__0.1/seed_56604/proposal_evaluations/defensive_gaussian"
+}

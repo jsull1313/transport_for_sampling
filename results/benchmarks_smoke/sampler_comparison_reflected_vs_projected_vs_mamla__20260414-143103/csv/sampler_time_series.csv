@@ -1,0 +1,7 @@
+dataset,sampler,repetition,run_dir,step,time,sample_sliced_w2,event_fraction,sampler_wall_seconds,sampler_model_budget,cost_G_evals,cost_gradient_evals
+hard_saddle_smoke,projected_ula,0,results/benchmarks_smoke/runs/hard_saddle_smoke__projected_ula__rep00__20260414-143103,0,0.0,0.32436980354019557,1.0,6.67001586407423e-07,0.0,0.0,0.0
+hard_saddle_smoke,projected_ula,0,results/benchmarks_smoke/runs/hard_saddle_smoke__projected_ula__rep00__20260414-143103,5,0.005,0.25760088377276036,1.0,0.004827541997656226,383.0,120.0,60.0
+hard_saddle_smoke,projected_ula,0,results/benchmarks_smoke/runs/hard_saddle_smoke__projected_ula__rep00__20260414-143103,10,0.01,0.24722795567594427,1.0,0.008273500017821789,765.0,240.0,120.0
+hard_saddle_smoke,mamla,0,results/benchmarks_smoke/runs/hard_saddle_smoke__mamla__rep00__20260414-143104,0,0.0,0.5140054709849987,1.0,6.660120561718941e-07,0.0,0.0,0.0
+hard_saddle_smoke,mamla,0,results/benchmarks_smoke/runs/hard_saddle_smoke__mamla__rep00__20260414-143104,5,0.005,0.4925552645740921,1.0,0.02305124996928498,654.0,0.0,60.0
+hard_saddle_smoke,mamla,0,results/benchmarks_smoke/runs/hard_saddle_smoke__mamla__rep00__20260414-143104,10,0.01,0.4810366711957593,1.0,0.0694189160130918,1382.0,0.0,120.0

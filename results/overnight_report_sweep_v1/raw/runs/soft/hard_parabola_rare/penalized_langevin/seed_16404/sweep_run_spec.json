@@ -1,0 +1,17 @@
+{
+  "benchmark_name": "hard_parabola_rare",
+  "problem_name": "hard_parabola_rare",
+  "method_name": "penalized_langevin",
+  "category": "soft",
+  "seed": 16404,
+  "sampler_kwargs": {
+    "penalty_lambda": 0.005,
+    "projection_mode": "analytic"
+  },
+  "soft_target_kind": "penalized",
+  "soft_target_params": {
+    "penalty_lambda": 0.005
+  },
+  "sweep_name": null,
+  "sweep_value": null
+}

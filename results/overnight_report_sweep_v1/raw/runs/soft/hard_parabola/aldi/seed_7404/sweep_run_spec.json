@@ -1,0 +1,19 @@
+{
+  "benchmark_name": "hard_parabola",
+  "problem_name": "hard_parabola",
+  "method_name": "aldi",
+  "category": "soft",
+  "seed": 7404,
+  "sampler_kwargs": {
+    "smoothing_scale": 0.05,
+    "initialization": "projected_origin_jitter",
+    "initial_jitter": 0.5
+  },
+  "soft_target_kind": "aldi",
+  "soft_target_params": {
+    "smoothing_scale": 0.05,
+    "smoothing_shift": 0.05
+  },
+  "sweep_name": null,
+  "sweep_value": null
+}

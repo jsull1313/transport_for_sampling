@@ -1,0 +1,10 @@
+dataset,sampler,repetition,run_dir,num_saved_snapshots,num_proposal_fit_times
+hard_parabola,penalized_langevin,0,results/benchmarks/runs/hard_parabola__penalized_langevin__rep00__20260414-164302,11,11
+hard_parabola,aldi,0,results/benchmarks/runs/hard_parabola__aldi__rep00__20260414-164309,11,11
+hard_parabola,aldi_gradient_free,0,results/benchmarks/runs/hard_parabola__aldi_gradient_free__rep00__20260414-164315,11,11
+hard_parabola_rare,penalized_langevin,0,results/benchmarks/runs/hard_parabola_rare__penalized_langevin__rep00__20260414-164321,11,11
+hard_parabola_rare,aldi,0,results/benchmarks/runs/hard_parabola_rare__aldi__rep00__20260414-164328,11,11
+hard_parabola_rare,aldi_gradient_free,0,results/benchmarks/runs/hard_parabola_rare__aldi_gradient_free__rep00__20260414-164334,11,11
+hard_saddle,penalized_langevin,0,results/benchmarks/runs/hard_saddle__penalized_langevin__rep00__20260414-164340,17,17
+hard_saddle,aldi,0,results/benchmarks/runs/hard_saddle__aldi__rep00__20260414-164350,17,17
+hard_saddle,aldi_gradient_free,0,results/benchmarks/runs/hard_saddle__aldi_gradient_free__rep00__20260414-164356,17,17

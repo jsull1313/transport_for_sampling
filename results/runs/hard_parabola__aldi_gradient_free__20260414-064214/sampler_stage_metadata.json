@@ -1,0 +1,49 @@
+{
+  "problem": "hard_parabola",
+  "sampler": "aldi_gradient_free",
+  "sampler_metadata": {
+    "smoothing_scale": 0.05,
+    "smoothing_shift": 0.2995732273553991,
+    "initialization": "base",
+    "initial_jitter": 0.5,
+    "gradient_free": true
+  },
+  "total_sampler_wall_seconds": 8.031010916980449,
+  "num_steps": 1000,
+  "num_particles": 1200,
+  "total_particle_steps": 1200000,
+  "cumulative_costs": {
+    "cost_particle_updates": 1200000.0,
+    "cost_forward_evals": 1200000.0,
+    "cost_gradient_evals": 1200000.0,
+    "cost_covariance_builds": 1000.0,
+    "cost_cross_covariance_builds": 1000.0,
+    "cost_centering_ops": 2000.0,
+    "cost_noise_matrix_draws": 1440000000.0
+  },
+  "save_steps": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+  ],
+  "point_times": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1
+  ],
+  "sampler_config": {
+    "num_particles": 1200,
+    "step_size": 0.0001,
+    "final_time": 0.1,
+    "save_time": 0.02,
+    "seed": 151,
+    "progress": true,
+    "progress_steps": 200
+  }
+}

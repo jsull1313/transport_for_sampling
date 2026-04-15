@@ -1,0 +1,2 @@
+benchmark_name,problem_name,method_name,category,seed,repeat_count,run_dir,status,timestamp,elapsed_wall_seconds,proposal_dir
+hard_parabola,hard_parabola,aldi_gradient_free,soft,8400,30,/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_smoke/raw/runs/soft/hard_parabola/aldi_gradient_free/seed_8400,completed,2026-04-15 02:08:09,94.14637708402006,/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_smoke/raw/runs/soft/hard_parabola/aldi_gradient_free/seed_8400/proposal_evaluations/defensive_gaussian

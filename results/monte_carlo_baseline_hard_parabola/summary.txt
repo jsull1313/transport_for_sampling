@@ -1,0 +1,9 @@
+num_samples=5000
+seed=20260414
+problem=hard_parabola
+failure_count=0
+pf_hat=0.000000000000
+pf_ref=0.000000000715
+ci95_lower=0.000000000000
+ci95_upper=0.000737503801
+ci95_upper_over_pf_ref=1032096.592870947439

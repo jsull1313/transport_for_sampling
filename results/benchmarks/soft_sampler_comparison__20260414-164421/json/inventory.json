@@ -1,0 +1,42 @@
+{
+  "found_samplers": [
+    "penalized_langevin",
+    "aldi",
+    "aldi_gradient_free"
+  ],
+  "found_datasets": [
+    {
+      "benchmark_name": "hard_parabola",
+      "problem_name": "hard_parabola",
+      "samplers": [
+        "penalized_langevin",
+        "aldi",
+        "aldi_gradient_free"
+      ]
+    },
+    {
+      "benchmark_name": "hard_parabola_rare",
+      "problem_name": "hard_parabola_rare",
+      "samplers": [
+        "penalized_langevin",
+        "aldi",
+        "aldi_gradient_free"
+      ]
+    },
+    {
+      "benchmark_name": "hard_saddle",
+      "problem_name": "hard_saddle",
+      "samplers": [
+        "penalized_langevin",
+        "aldi",
+        "aldi_gradient_free"
+      ]
+    }
+  ],
+  "found_proposals": [
+    "defensive_gaussian",
+    "gaussian",
+    "gaussian_mixture"
+  ],
+  "benchmark_focus": "proposal metrics only; sampler cloud metrics are intentionally not used as headline metrics for softened samplers"
+}

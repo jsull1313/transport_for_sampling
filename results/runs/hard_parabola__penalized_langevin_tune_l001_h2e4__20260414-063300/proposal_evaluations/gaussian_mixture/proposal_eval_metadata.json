@@ -1,0 +1,81 @@
+{
+  "proposal_name": "gaussian_mixture",
+  "proposal_coordinate_system": "flattened",
+  "proposal_metadata": {
+    "coordinate_system": "flattened",
+    "num_components": 3,
+    "regularization": 1e-05,
+    "max_iterations": 50,
+    "tolerance": 1e-05,
+    "init_seed": 1234
+  },
+  "target_reference_seeds": [
+    2026,
+    2027
+  ],
+  "main_reference_seed": 2026,
+  "fit_steps": [
+    0,
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000,
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750,
+    5000
+  ],
+  "fit_times": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35000000000000003,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7000000000000001,
+    0.75,
+    0.8,
+    0.8500000000000001,
+    0.9,
+    0.9500000000000001,
+    1.0
+  ],
+  "num_fit_times": 21,
+  "total_proposal_stage_seconds": 1.4492136670160107,
+  "proposal_eval_config": {
+    "proposal_fit_time": 0.05,
+    "proposal_coordinate_system": "flattened",
+    "target_reference_samples": 20000,
+    "target_reference_seeds": [
+      2026,
+      2027
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 3000,
+    "proposal_metric_seed": 404,
+    "sample_w2_reference_samples": 5000,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 24,
+    "proposal_w2_num_angles": 24
+  }
+}

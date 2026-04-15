@@ -1,0 +1,40 @@
+{
+  "problem": "hyperbolic_saddle",
+  "sampler": "projected_ula",
+  "sampler_metadata": {},
+  "total_sampler_wall_seconds": 2.2102955000009388,
+  "num_steps": 1000,
+  "num_particles": 1200,
+  "total_particle_steps": 1200000,
+  "cumulative_costs": {
+    "cost_particle_updates": 1200000.0,
+    "cost_gradient_evals": 1200000.0,
+    "cost_gaussian_draws": 2400000.0,
+    "cost_projections": 93302.0
+  },
+  "save_steps": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+  ],
+  "point_times": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1
+  ],
+  "sampler_config": {
+    "num_particles": 1200,
+    "step_size": 0.0001,
+    "final_time": 0.1,
+    "save_time": 0.02,
+    "seed": 151,
+    "progress": true,
+    "progress_steps": 200
+  }
+}

@@ -1,0 +1,4 @@
+step,time,elapsed_sampler_seconds,particle_steps_completed,sample_sliced_w2,event_fraction,mean_projection_distance,projection_rate,post_projection_violation,cost_particle_updates,cost_gradient_evals,cost_G_evals,cost_gaussian_draws,cost_projections
+0.0,0.0,5.00003807246685e-07,0.0,0.32436980354019557,1.0,0.0,0.0,0.0,,,,,
+5.0,0.005,0.003535625000949949,60.0,0.25760088377276036,1.0,0.012699099764545517,0.4166666666666667,0.0,60.0,60.0,120.0,120.0,23.0
+10.0,0.01,0.0072141659911721945,120.0,0.24722795567594427,1.0,0.007292462561884489,0.16666666666666666,0.0,120.0,120.0,240.0,240.0,45.0

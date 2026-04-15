@@ -1,0 +1,6 @@
+{
+  "best_family": "defensive_lambda_0.05",
+  "thinning_better_than_contiguous_on_average": 1.0,
+  "gaussian_state_best_abs_error": 0.0019216700857611717,
+  "defensive_best_abs_error": 5.019471751337913e-06
+}

@@ -1,0 +1,13 @@
+{
+  "benchmark_name": "hard_parabola",
+  "problem_name": "hard_parabola",
+  "method_name": "penalized_langevin",
+  "category": "soft",
+  "seed": 6416,
+  "repeat_count": 30,
+  "run_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/soft/hard_parabola/penalized_langevin/seed_6416",
+  "status": "completed",
+  "timestamp": "2026-04-15 04:46:33",
+  "elapsed_wall_seconds": 88.7983758340124,
+  "proposal_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/soft/hard_parabola/penalized_langevin/seed_6416/proposal_evaluations/defensive_gaussian"
+}

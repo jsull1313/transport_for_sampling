@@ -1,0 +1,43 @@
+{
+  "output_root": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs",
+  "run_name": "projected_ula__seed_17435",
+  "sampler": {
+    "num_particles": 256,
+    "step_size": 0.0001,
+    "final_time": 1.0,
+    "save_time": 0.05,
+    "seed": 17435,
+    "progress": true,
+    "progress_steps": 1000
+  },
+  "proposal_eval": {
+    "proposal_fit_time": 0.05,
+    "proposal_coordinate_system": "state",
+    "target_reference_samples": 10000,
+    "target_reference_seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 10000,
+    "proposal_metric_seed": 404,
+    "sample_w2_reference_samples": 4000,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 64,
+    "proposal_w2_num_angles": 64
+  },
+  "plotting": {
+    "point_times": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.7,
+      1.0
+    ],
+    "scatter_points": 300,
+    "grid_bins": 180
+  }
+}

@@ -1,0 +1,7 @@
+num_samples=2000
+seed=20260414
+failure_count=5
+pf_hat=0.002500000000
+pf_ref=0.004207305511
+mc_standard_error=0.001116635572
+relative_standard_error_vs_pf_ref=0.265403966674

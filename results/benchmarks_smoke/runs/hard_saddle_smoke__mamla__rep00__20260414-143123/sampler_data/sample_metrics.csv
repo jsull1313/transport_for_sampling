@@ -1,0 +1,4 @@
+step,time,elapsed_sampler_seconds,particle_steps_completed,sample_sliced_w2,event_fraction,mamla_acceptance_rate,mamla_mean_accept_prob,mamla_rejection_rate,mamla_inverse_failures,mamla_mean_barrier,mamla_cholesky_failures,mamla_mean_newton_iterations,mamla_mean_newton_backtracks,mamla_max_cholesky_jitter,cost_particle_updates,cost_gradient_evals,cost_barrier_gradient_evals,cost_barrier_hessian_evals,cost_inverse_map_solves,cost_newton_iterations,cost_proposal_density_evals
+0.0,0.0,7.079797796905041e-07,0.0,0.5140054709849987,1.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,
+5.0,0.005,0.02296404098160565,60.0,0.4925552645740921,1.0,1.0,0.9940809714183626,0.0,0.0,0.007071238158248532,0.0,4.083333333333333,0.3333333333333333,0.0,60.0,60.0,60.0,60.0,60.0,234.0,120.0
+10.0,0.01,0.07128979096887633,120.0,0.4810366711957593,1.0,0.9166666666666666,0.985886015493274,0.08333333333333333,0.0,0.01571621523304055,0.0,4.0,0.0,0.0,120.0,120.0,120.0,120.0,120.0,542.0,240.0

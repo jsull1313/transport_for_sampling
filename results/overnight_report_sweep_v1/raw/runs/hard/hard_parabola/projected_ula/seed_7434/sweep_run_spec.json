@@ -1,0 +1,12 @@
+{
+  "benchmark_name": "hard_parabola",
+  "problem_name": "hard_parabola",
+  "method_name": "projected_ula",
+  "category": "hard",
+  "seed": 7434,
+  "sampler_kwargs": {},
+  "soft_target_kind": null,
+  "soft_target_params": null,
+  "sweep_name": null,
+  "sweep_value": null
+}

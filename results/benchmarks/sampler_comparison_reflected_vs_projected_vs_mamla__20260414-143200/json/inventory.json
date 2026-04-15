@@ -1,0 +1,44 @@
+{
+  "found_samplers": [
+    "local_reflected_euler",
+    "projected_ula",
+    "mamla"
+  ],
+  "found_datasets": [
+    {
+      "benchmark_name": "hard_parabola",
+      "problem_name": "hard_parabola",
+      "samplers": [
+        "local_reflected_euler",
+        "projected_ula"
+      ]
+    },
+    {
+      "benchmark_name": "hard_parabola_rare",
+      "problem_name": "hard_parabola_rare",
+      "samplers": [
+        "local_reflected_euler",
+        "projected_ula"
+      ]
+    },
+    {
+      "benchmark_name": "hard_saddle",
+      "problem_name": "hard_saddle",
+      "samplers": [
+        "local_reflected_euler",
+        "projected_ula",
+        "mamla"
+      ]
+    }
+  ],
+  "found_proposals": [
+    "defensive_gaussian",
+    "gaussian",
+    "gaussian_mixture"
+  ],
+  "implemented_for_benchmark": [
+    "implemented hard_parabola_rare problem config",
+    "added hard_saddle registry alias for the bounded saddle benchmark",
+    "promoted the common defensive proposal into the reusable proposal registry"
+  ]
+}

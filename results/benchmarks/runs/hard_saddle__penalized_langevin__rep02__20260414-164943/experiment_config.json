@@ -1,0 +1,42 @@
+{
+  "output_root": "results/benchmarks/runs",
+  "run_name": "hard_saddle__penalized_langevin__rep02",
+  "sampler": {
+    "num_particles": 96,
+    "step_size": 0.0002,
+    "final_time": 0.8,
+    "save_time": 0.05,
+    "seed": 116976,
+    "progress": false,
+    "progress_steps": 1000000
+  },
+  "proposal_eval": {
+    "proposal_fit_time": 0.05,
+    "proposal_coordinate_system": "state",
+    "target_reference_samples": 12000,
+    "target_reference_seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 4000,
+    "proposal_metric_seed": 52920,
+    "sample_w2_reference_samples": 2500,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 24,
+    "proposal_w2_num_angles": 24
+  },
+  "plotting": {
+    "point_times": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "scatter_points": 700,
+    "grid_bins": 150
+  }
+}

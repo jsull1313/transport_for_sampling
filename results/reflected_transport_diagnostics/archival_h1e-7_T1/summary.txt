@@ -1,0 +1,10 @@
+Reflected archival run summary
+num_saved_snapshots = 52
+first_saved_time = 0.0
+last_saved_time = 1.0
+main_direct_kl_tail_mean = 0.002476081061273838
+main_direct_kl_tail_std = 0.003888822379724169
+hist80_tail_mean = 0.30621350547993836
+hist160_tail_mean = 0.816272935043088
+direct_kl_grid_shape = [52, 3, 3]
+reference_cache_shape = [3, 100000, 2]

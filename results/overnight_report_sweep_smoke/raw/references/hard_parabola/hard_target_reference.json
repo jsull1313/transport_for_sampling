@@ -1,0 +1,7 @@
+{
+  "benchmark_name": "hard_parabola",
+  "problem_name": "hard_parabola",
+  "reference_kind": "hard_target",
+  "num_samples": 40000,
+  "seed": 91001
+}

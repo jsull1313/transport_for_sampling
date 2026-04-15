@@ -1,0 +1,17 @@
+{
+  "benchmark_name": "hard_parabola_rare",
+  "problem_name": "hard_parabola_rare",
+  "method_name": "local_reflected_euler",
+  "category": "hard",
+  "seed": 16414,
+  "sampler_kwargs": {
+    "hit_tolerance": 1e-10,
+    "hit_max_iterations": 80,
+    "max_reflections": 8,
+    "inward_nudge": 1e-12
+  },
+  "soft_target_kind": null,
+  "soft_target_params": null,
+  "sweep_name": null,
+  "sweep_value": null
+}

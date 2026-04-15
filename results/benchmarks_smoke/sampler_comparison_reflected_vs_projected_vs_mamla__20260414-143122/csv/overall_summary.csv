@@ -1,0 +1,3 @@
+sampler,datasets_covered,median_pf_abs_error,median_pf_rel_error,median_pf_ess,median_pf_rmse,median_proposal_kl,median_point_cloud_w2,median_sampler_runtime_seconds,median_end_to_end_runtime_seconds,median_G_evaluation_count,median_gradient_evaluation_count,notes
+projected_ula,hard_saddle_smoke,0.16731723460253353,283.3050483361026,14.375146967062765,0.16731723460253353,4.437820399017594,nan,0.0072141659911721945,0.02623487397795543,640.0,120.0,
+mamla,hard_saddle_smoke,0.9994094096254718,1692.2209584332486,15.541926364319083,0.9994094096254718,65970.35414435316,0.5140054709849987,7.079797796905041e-07,0.006216332956682891,400.0,0.0,

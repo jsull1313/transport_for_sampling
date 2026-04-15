@@ -1,0 +1,42 @@
+{
+  "output_root": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/benchmarks/runs",
+  "run_name": "hard_saddle__mamla__rep02",
+  "sampler": {
+    "num_particles": 64,
+    "step_size": 0.0001,
+    "final_time": 0.3,
+    "save_time": 0.01,
+    "seed": 63401,
+    "progress": false,
+    "progress_steps": 1000000
+  },
+  "proposal_eval": {
+    "proposal_fit_time": 0.01,
+    "proposal_coordinate_system": "state",
+    "target_reference_samples": 12000,
+    "target_reference_seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 4000,
+    "proposal_metric_seed": 50516,
+    "sample_w2_reference_samples": 2500,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 24,
+    "proposal_w2_num_angles": 24
+  },
+  "plotting": {
+    "point_times": [
+      0.0,
+      0.02,
+      0.06,
+      0.12,
+      0.2,
+      0.3
+    ],
+    "scatter_points": 600,
+    "grid_bins": 150
+  }
+}

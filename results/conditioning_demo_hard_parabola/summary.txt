@@ -1,0 +1,5 @@
+problem=hard_parabola
+grid_size=350
+reference_failure_probability=7.145685841832e-10
+prior_density_max=1.989390851207e-01
+conditional_density_max=4.970890508718e+00

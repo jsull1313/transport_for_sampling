@@ -1,0 +1,27 @@
+{
+  "found_samplers": [
+    "local_reflected_euler",
+    "mamla",
+    "projected_ula"
+  ],
+  "found_datasets": [
+    {
+      "benchmark_name": "hard_saddle_smoke",
+      "problem_name": "hard_saddle",
+      "samplers": [
+        "projected_ula",
+        "mamla"
+      ]
+    }
+  ],
+  "found_proposals": [
+    "defensive_gaussian",
+    "gaussian",
+    "gaussian_mixture"
+  ],
+  "implemented_for_benchmark": [
+    "implemented hard_parabola_rare problem config",
+    "added hard_saddle registry alias for the bounded saddle benchmark",
+    "promoted the common defensive proposal into the reusable proposal registry"
+  ]
+}

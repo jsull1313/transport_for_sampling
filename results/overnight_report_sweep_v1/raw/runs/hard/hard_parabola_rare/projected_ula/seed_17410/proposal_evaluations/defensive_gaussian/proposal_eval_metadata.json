@@ -1,0 +1,81 @@
+{
+  "proposal_name": "defensive_gaussian",
+  "proposal_coordinate_system": "state",
+  "proposal_metadata": {
+    "coordinate_system": "state",
+    "regularization": 1e-06,
+    "broad_inflation": 4.0,
+    "mixing_weight": 0.05
+  },
+  "target_reference_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "main_reference_seed": 2026,
+  "fit_steps": [
+    0,
+    500,
+    1000,
+    1500,
+    2000,
+    2500,
+    3000,
+    3500,
+    4000,
+    4500,
+    5000,
+    5500,
+    6000,
+    6500,
+    7000,
+    7500,
+    8000,
+    8500,
+    9000,
+    9500,
+    10000
+  ],
+  "fit_times": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35000000000000003,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7000000000000001,
+    0.75,
+    0.8,
+    0.8500000000000001,
+    0.9,
+    0.9500000000000001,
+    1.0
+  ],
+  "num_fit_times": 21,
+  "total_proposal_stage_seconds": 80.39743854198605,
+  "proposal_eval_config": {
+    "proposal_fit_time": 0.05,
+    "proposal_coordinate_system": "state",
+    "target_reference_samples": 10000,
+    "target_reference_seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 10000,
+    "proposal_metric_seed": 404,
+    "sample_w2_reference_samples": 4000,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 64,
+    "proposal_w2_num_angles": 64
+  }
+}

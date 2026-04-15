@@ -1,0 +1,46 @@
+{
+  "problem": "hard_parabola_rare",
+  "sampler": "projected_ula",
+  "sampler_metadata": {},
+  "total_sampler_wall_seconds": 16.999776584038045,
+  "num_steps": 10000,
+  "num_particles": 256,
+  "total_particle_steps": 2560000,
+  "cumulative_costs": {
+    "cost_particle_updates": 2560000.0,
+    "cost_gradient_evals": 2560000.0,
+    "cost_G_evals": 5120000.0,
+    "cost_gaussian_draws": 5120000.0,
+    "cost_projections": 201187.0
+  },
+  "save_steps": [
+    0,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000
+  ],
+  "point_times": [
+    0.0,
+    0.1,
+    0.2,
+    0.4,
+    0.7,
+    1.0
+  ],
+  "sampler_config": {
+    "num_particles": 256,
+    "step_size": 0.0001,
+    "final_time": 1.0,
+    "save_time": 0.1,
+    "seed": 120268,
+    "progress": false,
+    "progress_steps": 1000000
+  }
+}

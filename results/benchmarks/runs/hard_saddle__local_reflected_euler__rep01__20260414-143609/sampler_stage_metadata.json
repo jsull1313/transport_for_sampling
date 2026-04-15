@@ -1,0 +1,52 @@
+{
+  "problem": "hard_saddle",
+  "sampler": "local_reflected_euler",
+  "sampler_metadata": {
+    "hit_tolerance": 1e-10,
+    "hit_max_iterations": 80,
+    "max_reflections": 8,
+    "inward_nudge": 1e-12
+  },
+  "total_sampler_wall_seconds": 1.4595746669801883,
+  "num_steps": 1000,
+  "num_particles": 64,
+  "total_particle_steps": 64000,
+  "cumulative_costs": {
+    "cost_particle_updates": 64000.0,
+    "cost_gradient_evals": 64000.0,
+    "cost_G_evals": 155434.0,
+    "cost_gaussian_draws": 128000.0,
+    "cost_boundary_hit_solves": 2884.0,
+    "cost_level_set_gradient_evals": 2884.0
+  },
+  "save_steps": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000
+  ],
+  "point_times": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1
+  ],
+  "sampler_config": {
+    "num_particles": 64,
+    "step_size": 0.0001,
+    "final_time": 0.1,
+    "save_time": 0.01,
+    "seed": 124413,
+    "progress": false,
+    "progress_steps": 1000000
+  }
+}

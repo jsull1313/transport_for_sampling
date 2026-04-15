@@ -1,0 +1,13 @@
+{
+  "benchmark_name": "hard_parabola_rare",
+  "problem_name": "hard_parabola_rare",
+  "method_name": "projected_ula",
+  "category": "hard",
+  "seed": 17405,
+  "repeat_count": 40,
+  "run_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/hard/hard_parabola_rare/projected_ula/seed_17405",
+  "status": "completed",
+  "timestamp": "2026-04-15 07:44:49",
+  "elapsed_wall_seconds": 101.38421695900615,
+  "proposal_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/hard/hard_parabola_rare/projected_ula/seed_17405/proposal_evaluations/defensive_gaussian"
+}

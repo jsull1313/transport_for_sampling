@@ -1,0 +1,2 @@
+benchmark_name,problem_name,method_name,method_label,category,category_label,seed,repeat_count,num_particles,step_size,final_time,save_time,proposal_fit_time,run_dir,soft_target_kind,soft_target_params,sweep_name,sweep_value
+hard_parabola,hard_parabola,aldi_gradient_free,Gradient-free ALDI,soft,soft,8400,30,128,0.001,1.0,0.05,0.05,/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_smoke/raw/runs/soft/hard_parabola/aldi_gradient_free/seed_8400,aldi,"{""smoothing_scale"": 0.05, ""smoothing_shift"": 0.05}",,

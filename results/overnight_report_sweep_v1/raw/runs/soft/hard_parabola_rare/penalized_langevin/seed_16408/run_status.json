@@ -1,0 +1,11 @@
+{
+  "benchmark_name": "hard_parabola_rare",
+  "problem_name": "hard_parabola_rare",
+  "method_name": "penalized_langevin",
+  "category": "soft",
+  "seed": 16408,
+  "repeat_count": 30,
+  "run_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/soft/hard_parabola_rare/penalized_langevin/seed_16408",
+  "status": "running",
+  "timestamp": "2026-04-15 10:51:41"
+}

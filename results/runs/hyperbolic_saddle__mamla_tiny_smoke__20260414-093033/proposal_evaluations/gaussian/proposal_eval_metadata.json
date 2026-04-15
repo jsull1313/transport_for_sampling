@@ -1,0 +1,37 @@
+{
+  "proposal_name": "gaussian",
+  "proposal_coordinate_system": "state",
+  "proposal_metadata": {
+    "coordinate_system": "state",
+    "regularization": 1e-05
+  },
+  "target_reference_seeds": [
+    2026
+  ],
+  "main_reference_seed": 2026,
+  "fit_steps": [
+    0,
+    10
+  ],
+  "fit_times": [
+    0.0,
+    0.01
+  ],
+  "num_fit_times": 2,
+  "total_proposal_stage_seconds": 0.2843493749969639,
+  "proposal_eval_config": {
+    "proposal_fit_time": 0.01,
+    "proposal_coordinate_system": "state",
+    "target_reference_samples": 256,
+    "target_reference_seeds": [
+      2026
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 128,
+    "proposal_metric_seed": 404,
+    "sample_w2_reference_samples": 48,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 24,
+    "proposal_w2_num_angles": 24
+  }
+}

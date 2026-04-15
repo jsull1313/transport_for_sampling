@@ -1,0 +1,13 @@
+{
+  "benchmark_name": "hard_parabola_rare",
+  "problem_name": "hard_parabola_rare",
+  "method_name": "local_reflected_euler",
+  "category": "hard",
+  "seed": 16418,
+  "repeat_count": 40,
+  "run_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/hard/hard_parabola_rare/local_reflected_euler/seed_16418",
+  "status": "completed",
+  "timestamp": "2026-04-15 07:02:42",
+  "elapsed_wall_seconds": 91.2961068340228,
+  "proposal_dir": "/Users/johnsullivan/Desktop/transport_methods_for_sampling/results/overnight_report_sweep_v1/raw/runs/hard/hard_parabola_rare/local_reflected_euler/seed_16418/proposal_evaluations/defensive_gaussian"
+}

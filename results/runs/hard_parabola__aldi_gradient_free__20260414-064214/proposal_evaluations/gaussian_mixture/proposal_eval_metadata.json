@@ -1,0 +1,51 @@
+{
+  "proposal_name": "gaussian_mixture",
+  "proposal_coordinate_system": "flattened",
+  "proposal_metadata": {
+    "coordinate_system": "flattened",
+    "num_components": 3,
+    "regularization": 1e-05,
+    "max_iterations": 50,
+    "tolerance": 1e-05,
+    "init_seed": 1234
+  },
+  "target_reference_seeds": [
+    2026,
+    2027
+  ],
+  "main_reference_seed": 2026,
+  "fit_steps": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+  ],
+  "fit_times": [
+    0.0,
+    0.02,
+    0.04,
+    0.060000000000000005,
+    0.08,
+    0.1
+  ],
+  "num_fit_times": 6,
+  "total_proposal_stage_seconds": 0.38952708401484415,
+  "proposal_eval_config": {
+    "proposal_fit_time": 0.02,
+    "proposal_coordinate_system": "flattened",
+    "target_reference_samples": 4000,
+    "target_reference_seeds": [
+      2026,
+      2027
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 1200,
+    "proposal_metric_seed": 404,
+    "sample_w2_reference_samples": 1200,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 24,
+    "proposal_w2_num_angles": 24
+  }
+}

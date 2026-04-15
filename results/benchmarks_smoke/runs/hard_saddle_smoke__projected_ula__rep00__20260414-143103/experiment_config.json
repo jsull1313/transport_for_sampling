@@ -1,0 +1,42 @@
+{
+  "output_root": "results/benchmarks_smoke/runs",
+  "run_name": "hard_saddle_smoke__projected_ula__rep00",
+  "sampler": {
+    "num_particles": 12,
+    "step_size": 0.001,
+    "final_time": 0.01,
+    "save_time": 0.005,
+    "seed": 116525,
+    "progress": false,
+    "progress_steps": 1000000
+  },
+  "proposal_eval": {
+    "proposal_fit_time": 0.005,
+    "proposal_coordinate_system": "state",
+    "target_reference_samples": 1000,
+    "target_reference_seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "main_reference_seed": 2026,
+    "proposal_metric_samples": 400,
+    "proposal_metric_seed": 50123,
+    "sample_w2_reference_samples": 300,
+    "sample_w2_reference_seed": 303,
+    "sample_w2_num_angles": 24,
+    "proposal_w2_num_angles": 24
+  },
+  "plotting": {
+    "point_times": [
+      0.0,
+      0.005,
+      0.01,
+      0.01,
+      0.01,
+      0.01
+    ],
+    "scatter_points": 100,
+    "grid_bins": 80
+  }
+}

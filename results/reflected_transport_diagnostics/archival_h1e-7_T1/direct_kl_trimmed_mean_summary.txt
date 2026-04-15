@@ -1,0 +1,10 @@
+Direct-KL postprocessing summary
+mode = trimmed_mean
+trim_fraction = 0.2
+used_knn_ks = [3, 5, 10]
+used_reference_seeds = [2026, 2027, 2028]
+num_curves_aggregated = 9
+aggregate_tail_mean = 0.0013963958960720047
+aggregate_tail_std = 0.001125937260141565
+original_main_knn_k = 5
+original_main_reference_seed = 2026

@@ -1,0 +1,371 @@
+{
+  "suite_name": "overnight_report_sweep_v1",
+  "base_seed": 6400,
+  "proposal": {
+    "name": "defensive_gaussian",
+    "kwargs": {
+      "coordinate_system": "state",
+      "regularization": 1.0e-6,
+      "broad_inflation": 4.0,
+      "mixing_weight": 0.05
+    }
+  },
+  "references": {
+    "hard_target_samples": 40000,
+    "soft_target_samples": 40000,
+    "soft_target_grid_bins": 260,
+    "w2_reference_subsample": 4000,
+    "proposal_reference_samples": 10000,
+    "fixed_projection_count": 64,
+    "fixed_projection_seed": 1729
+  },
+  "aggregation": {
+    "budget_grid_levels": 12,
+    "runtime_grid_levels": 12
+  },
+  "figure_settings": {
+    "hard_weight_benchmark": "hard_parabola_rare",
+    "soft_weight_benchmark": "hard_parabola_rare",
+    "soft_geometry_benchmark": "hard_saddle",
+    "hard_geometry_benchmark": "hard_saddle"
+  },
+  "hard_tasks": [
+    {
+      "benchmark_name": "hard_parabola",
+      "problem_name": "hard_parabola",
+      "repeat_count": 40,
+      "methods": [
+        {
+          "method_name": "local_reflected_euler",
+          "category": "hard",
+          "num_particles": 256,
+          "step_size": 1.0e-4,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "hit_tolerance": 1.0e-10,
+            "hit_max_iterations": 80,
+            "max_reflections": 8,
+            "inward_nudge": 1.0e-12
+          }
+        },
+        {
+          "method_name": "projected_ula",
+          "category": "hard",
+          "num_particles": 256,
+          "step_size": 1.0e-4,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {}
+        }
+      ]
+    },
+    {
+      "benchmark_name": "hard_parabola_rare",
+      "problem_name": "hard_parabola_rare",
+      "repeat_count": 40,
+      "methods": [
+        {
+          "method_name": "local_reflected_euler",
+          "category": "hard",
+          "num_particles": 256,
+          "step_size": 1.0e-4,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "hit_tolerance": 1.0e-10,
+            "hit_max_iterations": 80,
+            "max_reflections": 8,
+            "inward_nudge": 1.0e-12
+          }
+        },
+        {
+          "method_name": "projected_ula",
+          "category": "hard",
+          "num_particles": 256,
+          "step_size": 1.0e-4,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {}
+        }
+      ]
+    },
+    {
+      "benchmark_name": "hard_saddle",
+      "problem_name": "hard_saddle",
+      "repeat_count": 16,
+      "methods": [
+        {
+          "method_name": "local_reflected_euler",
+          "category": "hard",
+          "num_particles": 64,
+          "step_size": 1.0e-4,
+          "final_time": 0.3,
+          "save_time": 0.02,
+          "proposal_fit_time": 0.02,
+          "point_times": [0.0, 0.02, 0.06, 0.12, 0.2, 0.3],
+          "sampler_kwargs": {
+            "hit_tolerance": 1.0e-10,
+            "hit_max_iterations": 80,
+            "max_reflections": 8,
+            "inward_nudge": 1.0e-12
+          }
+        },
+        {
+          "method_name": "projected_ula",
+          "category": "hard",
+          "num_particles": 64,
+          "step_size": 1.0e-4,
+          "final_time": 0.3,
+          "save_time": 0.02,
+          "proposal_fit_time": 0.02,
+          "point_times": [0.0, 0.02, 0.06, 0.12, 0.2, 0.3],
+          "sampler_kwargs": {}
+        },
+        {
+          "method_name": "mamla",
+          "category": "hard",
+          "num_particles": 64,
+          "step_size": 1.0e-4,
+          "final_time": 0.3,
+          "save_time": 0.02,
+          "proposal_fit_time": 0.02,
+          "point_times": [0.0, 0.02, 0.06, 0.12, 0.2, 0.3],
+          "sampler_kwargs": {
+            "interior_eps": 1.0e-10,
+            "newton_tol": 1.0e-10,
+            "max_newton_iterations": 40,
+            "max_backtracks": 40,
+            "initial_jitter": 0.08
+          }
+        }
+      ]
+    }
+  ],
+  "soft_tasks": [
+    {
+      "benchmark_name": "hard_parabola",
+      "problem_name": "hard_parabola",
+      "repeat_count": 30,
+      "methods": [
+        {
+          "method_name": "penalized_langevin",
+          "category": "soft",
+          "soft_target_kind": "penalized",
+          "num_particles": 128,
+          "step_size": 1.0e-4,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "penalty_lambda": 0.005,
+            "projection_mode": "analytic"
+          },
+          "soft_target_params": {
+            "penalty_lambda": 0.005
+          }
+        },
+        {
+          "method_name": "aldi",
+          "category": "soft",
+          "soft_target_kind": "aldi",
+          "num_particles": 128,
+          "step_size": 1.0e-3,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "smoothing_scale": 0.05,
+            "initialization": "projected_origin_jitter",
+            "initial_jitter": 0.5
+          },
+          "soft_target_params": {
+            "smoothing_scale": 0.05,
+            "smoothing_shift": 0.05
+          }
+        },
+        {
+          "method_name": "aldi_gradient_free",
+          "category": "soft",
+          "soft_target_kind": "aldi",
+          "num_particles": 128,
+          "step_size": 1.0e-3,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "smoothing_scale": 0.05,
+            "initialization": "projected_origin_jitter",
+            "initial_jitter": 0.5
+          },
+          "soft_target_params": {
+            "smoothing_scale": 0.05,
+            "smoothing_shift": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_name": "hard_parabola_rare",
+      "problem_name": "hard_parabola_rare",
+      "repeat_count": 30,
+      "methods": [
+        {
+          "method_name": "penalized_langevin",
+          "category": "soft",
+          "soft_target_kind": "penalized",
+          "num_particles": 128,
+          "step_size": 1.0e-4,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "penalty_lambda": 0.005,
+            "projection_mode": "analytic"
+          },
+          "soft_target_params": {
+            "penalty_lambda": 0.005
+          }
+        },
+        {
+          "method_name": "aldi",
+          "category": "soft",
+          "soft_target_kind": "aldi",
+          "num_particles": 128,
+          "step_size": 1.0e-3,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "smoothing_scale": 0.05,
+            "initialization": "projected_origin_jitter",
+            "initial_jitter": 0.5
+          },
+          "soft_target_params": {
+            "smoothing_scale": 0.05,
+            "smoothing_shift": 0.05
+          }
+        },
+        {
+          "method_name": "aldi_gradient_free",
+          "category": "soft",
+          "soft_target_kind": "aldi",
+          "num_particles": 128,
+          "step_size": 1.0e-3,
+          "final_time": 1.0,
+          "save_time": 0.05,
+          "proposal_fit_time": 0.05,
+          "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+          "sampler_kwargs": {
+            "smoothing_scale": 0.05,
+            "initialization": "projected_origin_jitter",
+            "initial_jitter": 0.5
+          },
+          "soft_target_params": {
+            "smoothing_scale": 0.05,
+            "smoothing_shift": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_name": "hard_saddle",
+      "problem_name": "hard_saddle",
+      "repeat_count": 20,
+      "methods": [
+        {
+          "method_name": "penalized_langevin",
+          "category": "soft",
+          "soft_target_kind": "penalized",
+          "num_particles": 96,
+          "step_size": 2.0e-4,
+          "final_time": 0.8,
+          "save_time": 0.04,
+          "proposal_fit_time": 0.04,
+          "point_times": [0.0, 0.04, 0.08, 0.16, 0.32, 0.8],
+          "sampler_kwargs": {
+            "penalty_lambda": 0.01,
+            "projection_mode": "analytic"
+          },
+          "soft_target_params": {
+            "penalty_lambda": 0.01
+          }
+        },
+        {
+          "method_name": "aldi",
+          "category": "soft",
+          "soft_target_kind": "aldi",
+          "num_particles": 96,
+          "step_size": 1.0e-3,
+          "final_time": 0.8,
+          "save_time": 0.04,
+          "proposal_fit_time": 0.04,
+          "point_times": [0.0, 0.04, 0.08, 0.16, 0.32, 0.8],
+          "sampler_kwargs": {
+            "smoothing_scale": 0.05,
+            "initialization": "projected_origin_jitter",
+            "initial_jitter": 0.25
+          },
+          "soft_target_params": {
+            "smoothing_scale": 0.05,
+            "smoothing_shift": 0.0
+          }
+        },
+        {
+          "method_name": "aldi_gradient_free",
+          "category": "soft",
+          "soft_target_kind": "aldi",
+          "num_particles": 96,
+          "step_size": 1.0e-3,
+          "final_time": 0.8,
+          "save_time": 0.04,
+          "proposal_fit_time": 0.04,
+          "point_times": [0.0, 0.04, 0.08, 0.16, 0.32, 0.8],
+          "sampler_kwargs": {
+            "smoothing_scale": 0.05,
+            "initialization": "projected_origin_jitter",
+            "initial_jitter": 0.25
+          },
+          "soft_target_params": {
+            "smoothing_scale": 0.05,
+            "smoothing_shift": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "smoothing_sweeps": [
+    {
+      "sweep_name": "aldi_gradient_free_smoothing_tradeoff",
+      "benchmark_name": "hard_parabola_rare",
+      "problem_name": "hard_parabola_rare",
+      "repeat_count": 20,
+      "method_name": "aldi_gradient_free",
+      "soft_target_kind": "aldi",
+      "num_particles": 128,
+      "step_size": 1.0e-3,
+      "final_time": 1.0,
+      "save_time": 0.05,
+      "proposal_fit_time": 0.05,
+      "point_times": [0.0, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+      "smoothing_values": [0.02, 0.05, 0.1, 0.2],
+      "sampler_kwargs_template": {
+        "initialization": "projected_origin_jitter",
+        "initial_jitter": 0.5
+      }
+    }
+  ]
+}

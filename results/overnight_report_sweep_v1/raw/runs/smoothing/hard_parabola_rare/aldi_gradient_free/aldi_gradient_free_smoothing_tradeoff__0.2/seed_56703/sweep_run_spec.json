@@ -1,0 +1,19 @@
+{
+  "benchmark_name": "hard_parabola_rare",
+  "problem_name": "hard_parabola_rare",
+  "method_name": "aldi_gradient_free",
+  "category": "smoothing",
+  "seed": 56703,
+  "sampler_kwargs": {
+    "initialization": "projected_origin_jitter",
+    "initial_jitter": 0.5,
+    "smoothing_scale": 0.2
+  },
+  "soft_target_kind": "aldi",
+  "soft_target_params": {
+    "smoothing_scale": 0.2,
+    "smoothing_shift": 0.2
+  },
+  "sweep_name": "aldi_gradient_free_smoothing_tradeoff",
+  "sweep_value": 0.2
+}
